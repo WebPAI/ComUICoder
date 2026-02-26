@@ -43,7 +43,7 @@ We recommend creating a new Python environment to avoid conflicts with your syst
 
 Taking screenshots and running evaluations also need to install browsers `playwright install`
 
-### 2. Frontend Setup (Vue)
+### 3. Frontend Setup (Vue)
 Run the following commands:
 ```
 cd my-vue-app
