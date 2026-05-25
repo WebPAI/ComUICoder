@@ -1,6 +1,6 @@
 # ComUICoder: Component-based Reusable UI Code Generation for Complex Websites via Semantic Segmentation and Element-wise Feedback
 
-Quick links: [Paper](https://arxiv.org/abs/2602.19276) | [Prompts](./ComUICoder/Prompts.py) | [Annotation Guideline](./annotation/)
+Quick links: [Paper](https://arxiv.org/abs/2602.19276) | [Prompts](./ComUICoder/Prompts.py) | [Annotation Guideline](./annotation/) | [Huggingface Dataset](https://huggingface.co/datasets/whale99/ComUIBench)
 
 - ComUICoder: Our framework
 - annotation: Annotation guidelines for website selection, UI block annotation and grouping.
