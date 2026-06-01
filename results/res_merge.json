@@ -1,0 +1,251 @@
+[{
+  "merge_threshold": 0.8,
+  "graph_threshold": 0.3,
+  "size_ratio_thresh": 0.5,
+  "mean_ari": 0.7480936239318241,
+  "mean_v_measure": 0.9399887765182553,
+  "mean_homogeneity": 0.9570337374651807,
+  "mean_completeness": 0.9252890965561062,
+  "num_folders": 40,
+  "num_cluster": 1005
+},{
+  "merge_threshold": 0.8,
+  "graph_threshold": 0.3,
+  "size_ratio_thresh": 0.6,
+  "mean_ari": 0.7482895749729337,
+  "mean_v_measure": 0.9403900084710578,
+  "mean_homogeneity": 0.9572162587013688,
+  "mean_completeness": 0.925939990974452,
+  "num_folders": 40,
+  "num_cluster": 1005
+},{
+  "merge_threshold": 0.8,
+  "graph_threshold": 0.3,
+  "size_ratio_thresh": 0.7,
+  "mean_ari": 0.7506776144949241,
+  "mean_v_measure": 0.9409411641564592,
+  "mean_homogeneity": 0.9585918835648931,
+  "mean_completeness": 0.9257123593617909,
+  "num_folders": 40,
+  "num_cluster": 1009
+},{
+  "merge_threshold": 0.8,
+  "graph_threshold": 0.3,
+  "size_ratio_thresh": 0.8,
+  "mean_ari": 0.7474699769441532,
+  "mean_v_measure": 0.9402575994453235,
+  "mean_homogeneity": 0.9582429118704197,
+  "mean_completeness": 0.9246551536015671,
+  "num_folders": 40,
+  "num_cluster": 1011
+},{
+  "merge_threshold": 0.8,
+  "graph_threshold": 0.3,
+  "size_ratio_thresh": 0.9,
+  "mean_ari": 0.7491751484461491,
+  "mean_v_measure": 0.9412798918000232,
+  "mean_homogeneity": 0.9608023979400299,
+  "mean_completeness": 0.9241289586094783,
+  "num_folders": 40,
+  "num_cluster": 1018
+},{
+  "merge_threshold": 0.8,
+  "graph_threshold": 0.4,
+  "size_ratio_thresh": 0.5,
+  "mean_ari": 0.753146043797903,
+  "mean_v_measure": 0.9414603407315718,
+  "mean_homogeneity": 0.9598955088355977,
+  "mean_completeness": 0.9253782202287993,
+  "num_folders": 40,
+  "num_cluster": 1012
+},{
+  "merge_threshold": 0.8,
+  "graph_threshold": 0.4,
+  "size_ratio_thresh": 0.6,
+  "mean_ari": 0.7523160199412935,
+  "mean_v_measure": 0.9415002587655967,
+  "mean_homogeneity": 0.9593952151246711,
+  "mean_completeness": 0.9259817131836362,
+  "num_folders": 40,
+  "num_cluster": 1011
+},{
+  "merge_threshold": 0.8,
+  "graph_threshold": 0.4,
+  "size_ratio_thresh": 0.7,
+  "mean_ari": 0.7550015238302554,
+  "mean_v_measure": 0.9421149243474339,
+  "mean_homogeneity": 0.9607708399881953,
+  "mean_completeness": 0.9258765285877673,
+  "num_folders": 40,
+  "num_cluster": 1014
+},{
+  "merge_threshold": 0.8,
+  "graph_threshold": 0.4,
+  "size_ratio_thresh": 0.8,
+  "mean_ari": 0.7527267388805684,
+  "mean_v_measure": 0.9416265342317602,
+  "mean_homogeneity": 0.9598020490355367,
+  "mean_completeness": 0.9258156034519385,
+  "num_folders": 40,
+  "num_cluster": 1013
+},{
+  "merge_threshold": 0.8,
+  "graph_threshold": 0.4,
+  "size_ratio_thresh": 0.9,
+  "mean_ari": 0.7496840958663251,
+  "mean_v_measure": 0.9415354859733608,
+  "mean_homogeneity": 0.961120080750878,
+  "mean_completeness": 0.9243225237790036,
+  "num_folders": 40,
+  "num_cluster": 1019
+},{
+  "merge_threshold": 0.8,
+  "graph_threshold": 0.5,
+  "size_ratio_thresh": 0.5,
+  "mean_ari": 0.753893281679903,
+  "mean_v_measure": 0.9417276958355343,
+  "mean_homogeneity": 0.9595801722053624,
+  "mean_completeness": 0.9262633358156378,
+  "num_folders": 40,
+  "num_cluster": 1010
+},{
+  "merge_threshold": 0.8,
+  "graph_threshold": 0.5,
+  "size_ratio_thresh": 0.6,
+  "mean_ari": 0.754045685694768,
+  "mean_v_measure": 0.9418264358084592,
+  "mean_homogeneity": 0.9597642313245023,
+  "mean_completeness": 0.9262717976314179,
+  "num_folders": 40,
+  "num_cluster": 1011
+},{
+  "merge_threshold": 0.8,
+  "graph_threshold": 0.5,
+  "size_ratio_thresh": 0.7,
+  "mean_ari": 0.7567311895837301,
+  "mean_v_measure": 0.9424411013902964,
+  "mean_homogeneity": 0.9611398561880267,
+  "mean_completeness": 0.9261666130355488,
+  "num_folders": 40,
+  "num_cluster": 1014
+},{
+  "merge_threshold": 0.8,
+  "graph_threshold": 0.5,
+  "size_ratio_thresh": 0.8,
+  "mean_ari": 0.7542953623637957,
+  "mean_v_measure": 0.9420182480027203,
+  "mean_homogeneity": 0.960437557778639,
+  "mean_completeness": 0.9259591398952187,
+  "num_folders": 40,
+  "num_cluster": 1014
+},{
+  "merge_threshold": 0.8,
+  "graph_threshold": 0.5,
+  "size_ratio_thresh": 0.9,
+  "mean_ari": 0.7496840958663251,
+  "mean_v_measure": 0.9415354859733608,
+  "mean_homogeneity": 0.961120080750878,
+  "mean_completeness": 0.9243225237790036,
+  "num_folders": 40,
+  "num_cluster": 1019
+},{
+  "merge_threshold": 0.8,
+  "graph_threshold": 0.6,
+  "size_ratio_thresh": 0.5,
+  "mean_ari": 0.7525081017495343,
+  "mean_v_measure": 0.9421981023031835,
+  "mean_homogeneity": 0.9619742846515514,
+  "mean_completeness": 0.9249403751841803,
+  "num_folders": 40,
+  "num_cluster": 1019
+},{
+  "merge_threshold": 0.8,
+  "graph_threshold": 0.6,
+  "size_ratio_thresh": 0.6,
+  "mean_ari": 0.7504432296463958,
+  "mean_v_measure": 0.9417861746795863,
+  "mean_homogeneity": 0.9611617348274129,
+  "mean_completeness": 0.9248769355584379,
+  "num_folders": 40,
+  "num_cluster": 1018
+},{
+  "merge_threshold": 0.8,
+  "graph_threshold": 0.6,
+  "size_ratio_thresh": 0.7,
+  "mean_ari": 0.7512549988667845,
+  "mean_v_measure": 0.9418303730137836,
+  "mean_homogeneity": 0.9610601774535118,
+  "mean_completeness": 0.9250619897496355,
+  "num_folders": 40,
+  "num_cluster": 1017
+},{
+  "merge_threshold": 0.8,
+  "graph_threshold": 0.6,
+  "size_ratio_thresh": 0.8,
+  "mean_ari": 0.7491683332210897,
+  "mean_v_measure": 0.9414531073810961,
+  "mean_homogeneity": 0.9610601774535118,
+  "mean_completeness": 0.9242894619733049,
+  "num_folders": 40,
+  "num_cluster": 1019
+},{
+  "merge_threshold": 0.8,
+  "graph_threshold": 0.6,
+  "size_ratio_thresh": 0.9,
+  "mean_ari": 0.7500203571915508,
+  "mean_v_measure": 0.9415726123370274,
+  "mean_homogeneity": 0.961120080750878,
+  "mean_completeness": 0.9243988701568938,
+  "num_folders": 40,
+  "num_cluster": 1019
+},{
+  "merge_threshold": 0.8,
+  "graph_threshold": 0.7,
+  "size_ratio_thresh": 0.5,
+  "mean_ari": 0.7495045945463152,
+  "mean_v_measure": 0.9414902337447627,
+  "mean_homogeneity": 0.9610601774535118,
+  "mean_completeness": 0.9243658083511951,
+  "num_folders": 40,
+  "num_cluster": 1019
+},{
+  "merge_threshold": 0.8,
+  "graph_threshold": 0.7,
+  "size_ratio_thresh": 0.6,
+  "mean_ari": 0.7495045945463152,
+  "mean_v_measure": 0.9414902337447627,
+  "mean_homogeneity": 0.9610601774535118,
+  "mean_completeness": 0.9243658083511951,
+  "num_folders": 40,
+  "num_cluster": 1019
+},{
+  "merge_threshold": 0.8,
+  "graph_threshold": 0.7,
+  "size_ratio_thresh": 0.7,
+  "mean_ari": 0.7495045945463152,
+  "mean_v_measure": 0.9414902337447627,
+  "mean_homogeneity": 0.9610601774535118,
+  "mean_completeness": 0.9243658083511951,
+  "num_folders": 40,
+  "num_cluster": 1019
+},{
+  "merge_threshold": 0.8,
+  "graph_threshold": 0.7,
+  "size_ratio_thresh": 0.8,
+  "mean_ari": 0.7495045945463152,
+  "mean_v_measure": 0.9414902337447627,
+  "mean_homogeneity": 0.9610601774535118,
+  "mean_completeness": 0.9243658083511951,
+  "num_folders": 40,
+  "num_cluster": 1019
+},{
+  "merge_threshold": 0.8,
+  "graph_threshold": 0.7,
+  "size_ratio_thresh": 0.9,
+  "mean_ari": 0.7500203571915508,
+  "mean_v_measure": 0.9415726123370274,
+  "mean_homogeneity": 0.961120080750878,
+  "mean_completeness": 0.9243988701568938,
+  "num_folders": 40,
+  "num_cluster": 1019
+}]
