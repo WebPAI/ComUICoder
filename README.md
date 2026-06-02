@@ -23,6 +23,8 @@ Multimodal Large Language Models (MLLMs) have demonstrated strong performance on
 First, download our multipage website dataset from the following link:
 [Google Drive Download](https://drive.google.com/file/d/1J64BRvXYAUL0ClT80hP26BHxNYRcgZ4L/view?usp=sharing)
 
+If you want to download the dataset with component annotation, please use [Huggingface Dataset](https://huggingface.co/datasets/whale99/ComUIBench).
+
 After downloading, extract and place the data into the `./multipage_data` directory. Ensure the directory structure follows this format:
 
 ```text
@@ -145,6 +147,16 @@ the generated webpage. In contrast, when the feedback mechanism is activated (c)
 
 ![feeback_example](./assets/feedback_example.png)
 
+## Baseline Methods
+
+For baseline methods, we use the official implementations based on their code repo:
+[WebCoder-1B](https://huggingface.co/xcodemind/webcoder/tree/main)
+[WebSight-8B](https://huggingface.co/HuggingFaceM4/VLM_WebSight_finetuned)
+[Design2Code](https://github.com/NoviScl/Design2Code)
+[UICopilot](https://github.com/CGCL-codes/naturalcc/tree/main/examples/uicopilot)
+[DCGen](https://github.com/WebPAI/DCGen)
+[LatCoder](https://github.com/CGCL-codes/naturalcc/tree/main/examples/latcoder)
+[LayoutCoder](https://github.com/ay7u1009/LayoutCoder)
 
 ## 🔥 Citation
 
