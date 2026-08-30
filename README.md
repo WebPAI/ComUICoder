@@ -161,13 +161,20 @@ For baseline methods, we use the official implementations based on their code re
 ## 🔥 Citation
 
 ```
-@misc{xiao2026comuicoder,
-      title={ComUICoder: Component-based Reusable UI Code Generation for Complex Websites via Semantic Segmentation and Element-wise Feedback}, 
-      author={Jingyu Xiao and Jiantong Qin and Shuoqi Li and Man Ho Lam and Yuxuan Wan and Jen-tse Huang and Yintong Huo and Michael R. Lyu},
-      year={2026},
-      eprint={2602.19276},
-      archivePrefix={arXiv},
-      primaryClass={cs.SE},
-      url={https://arxiv.org/abs/2602.19276}, 
+@inproceedings{xiao2026comuicoder,
+    author = {Xiao, Jingyu and Qin, Jiantong and Li, Shuoqi and Lam, Man Ho and Wan, Yuxuan and Huang, Jen-tse and Huo, Yintong and Lyu, Michael R.},
+    title = {Component-based Reusable UI Code Generation for Complex Websites via Semantic Segmentation and Fine-grained Feedback},
+    year = {2026},
+    isbn = {9798400722592},
+    publisher = {Association for Computing Machinery},
+    address = {New York, NY, USA},
+    url = {https://doi.org/10.1145/3770855.3817689},
+    doi = {10.1145/3770855.3817689},
+    booktitle = {Proceedings of the 32nd ACM SIGKDD Conference on Knowledge Discovery and Data Mining V.2},
+    pages = {5638–5649},
+    numpages = {12},
+    keywords = {code generation, mllms, web development},
+    location = {Republic of Korea},
+    series = {KDD '26}
 }
 ```
