@@ -19,12 +19,12 @@ open-clip-torch
 openai==1.11.1
 openai-clip==1.0.1
 tokenizers
-torch==2.2.0
+torch==2.6.0
 torchvision
 transformers
 greenlet==3.0.3
 tqdm==4.66.2
-pillow==10.2.0
+pillow==12.3.0
 pydantic==2.6.3
 httpx==0.27.0
 distro==1.9.0
